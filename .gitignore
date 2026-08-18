@@ -1,0 +1,12 @@
+# Raw data - downloaded automatically by run_analysis.R on first run
+UCI HAR Dataset/
+UCI_HAR_Dataset.zip
+
+# Regenerable intermediate (7.9 MB). tidy_data.txt is the deliverable
+# and IS committed.
+merged_data.txt
+
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
